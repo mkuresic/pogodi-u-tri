@@ -1,0 +1,14 @@
+# System and tools
+.DS_Store
+Thumbs.db
+desktop.ini
+*.stackdump
+*.log
+.vscode/
+.idea/
+.claude/settings.local.json
+
+# Local
+node_modules/
+.env
+.env.*
